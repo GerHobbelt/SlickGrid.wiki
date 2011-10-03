@@ -51,4 +51,4 @@ _gaq.push(['_trackPageview']);
 
 * "Colspan":http://mleibman.github.com/SlickGrid/examples/example-colspan.html
 
-* "Frozen Columns":https://github.com/JLynch7/SlickGrid/blob/1.4.3-frozenRows/examples/example-frozenColumns.html
+* "Frozen Columns":https://github.com/JLynch7/SlickGrid/1.4.3-frozenRows/examples/example-frozenColumns.html
