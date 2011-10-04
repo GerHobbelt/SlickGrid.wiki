@@ -49,6 +49,6 @@ _gaq.push(['_trackPageview']);
 
 * "Interactive grouping and aggregates":http://mleibman.github.com/SlickGrid/examples/example-grouping.
 
-* "Colspan":http://mleibman.github.com/SlickGrid/examples/example-colspan.html
+* "Colspan":http://jlynch7.github.com/SlickGrid/examples/example-colspan.html
 
-* "Frozen Columns":https://jlynch7.github.com/JLynch7/SlickGrid/1.4.3-frozenRows/examples/example-frozenColumns.html
+* "Frozen Columns":http://jlynch7.github.com/SlickGrid/examples/example-frozenColumns.html
