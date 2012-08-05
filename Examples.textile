@@ -25,7 +25,7 @@ _gaq.push(['_trackPageview']);
 
 * "Implementing Undo":http://jlynch7.github.com/SlickGrid/examples/example3b-editing-with-undo.html
 
-* (most comprehensive) "Using a filtered data view to drive the grid":http://mleibman.github.com/SlickGrid/examples/example4-model.html
+* (most comprehensive) "Using a filtered data view to drive the grid":http://jlynch7.github.com/SlickGrid/examples/example4-model.html
 
 * "Adding tree functionality (expand/collapse) to the grid":http://jlynch7.github.com/SlickGrid/examples/example5-collapsing.html
 
