@@ -56,3 +56,9 @@ _gaq.push(['_trackPageview']);
 * "Frozen Rows":http://jlynch7.github.com/SlickGrid/examples/example-frozen-rows.html
 
 * "Frozen Columns & Rows":http://jlynch7.github.com/SlickGrid/examples/example-frozen-columns-and-rows.html
+
+* "Frozen Columns Auto-height":http://jlynch7.github.com/SlickGrid/examples/example-frozen-columns-autoheight.html
+
+* "Frozen Row Re-Ordering":http://jlynch7.github.com/SlickGrid/examples/example-frozen-row-reordering.html
+
+* "Frozen Spreadsheet":http://jlynch7.github.com/SlickGrid/examples/example-frozen-spreadsheet.html
