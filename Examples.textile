@@ -61,4 +61,4 @@ _gaq.push(['_trackPageview']);
 
 * "Frozen Row Re-Ordering":http://jlynch7.github.com/SlickGrid/examples/example-frozen-row-reordering.html
 
-* "Frozen Spreadsheet":http://jlynch7.github.com/SlickGrid/examples/example-frozen-spreadsheet.html
+* "Frozen Spreadsheet":http://jlynch7.github.com/SlickGrid/examples/example-frozen-columns-and-rows-spreadsheet.html
