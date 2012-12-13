@@ -62,3 +62,6 @@ _gaq.push(['_trackPageview']);
 * "Plugin: Column header buttons":http://mleibman.github.com/SlickGrid/examples/example-plugin-headerbuttons.html
 
 * "Plugin: Column header menu":http://mleibman.github.com/SlickGrid/examples/example-plugin-headermenu.html
+
+* "Grouping Grid Header":http://hariharanpalani.github.com/SlickGrid/examples/example-HeaderGrouping.html
+               This example shows one level of grouping in grid header.
