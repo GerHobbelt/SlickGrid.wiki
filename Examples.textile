@@ -15,7 +15,7 @@ _gaq.push(['_trackPageview']);
 
 * "Basic use with minimal configuration":http://mleibman.github.com/SlickGrid/examples/example1-simple.html
 
-* "Basic use with column order":http://github.com/marioandujar/SlickGrid/blob/master/examples/example-simple-with-order-columns.html
+* "Basic use with column order":http://marioandujar.github.io/marioandujar/SlickGrid/blob/master/examples/example-simple-with-order-columns.html
 
 * "Adding some formatting":http://mleibman.github.com/SlickGrid/examples/example2-formatters.html
 
