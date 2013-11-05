@@ -9,7 +9,7 @@ SlickGrid is very flexible in how it consumes the data.  The data is passed to t
 
 RemoteDataView (`Slick.Data.RemoteDataView` included in `slick.remotedataview.js`) is one such data provider.
  
-If all of the data is available on the client (i.e. in a JavaScript array), RemoteDataView operates much the same as DataView. The key difference is the ability for it to request data in chunks, asynchronously or not. Provided along with this data provider is a [[RemoteDataUpdater]]. It provides much needed communication between the RemoteDataView and a [[Slick.Grid]] instance. 
+If all of the data is available on the client (i.e. in a JavaScript array), RemoteDataView operates much the same as DataView. The key difference is the ability for it to request data in chunks, asynchronously or not. Provided along with this data provider is a [[RemoteDataIntegrater]]. It provides much needed communication between the RemoteDataView and a [[Slick.Grid]] instance.
 
 RemoteDataView works by accessing data remotely based on a couple defined interfaces. It requests data as needed by [[Slick.Grid]]. 
 
