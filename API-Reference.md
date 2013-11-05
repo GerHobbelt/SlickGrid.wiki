@@ -13,6 +13,8 @@ This is the API reference for SlickGrid.
 
 ### [[DataView]]
 
+### [[RemoteDataView]]
+
 ### [[Slick.Data.RemoteModel]]
 
 ### [[Slick.Event]]
