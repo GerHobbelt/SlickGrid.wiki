@@ -5,7 +5,7 @@
 Quite simply, SlickGrid is a JavaScript grid/spreadsheet component.
 It is an advanced component and is going to be a bit more difficult to learn and configure, but once you realize its full potential, it will blow your mind!
 
-New highlights:
+Working On:
     * Column Freezing (Supports left column freezing)
     * Header Grouping
     * Footer Row
