@@ -1,11 +1,17 @@
-<h1>Welcome to the Advanced SlickGrid!</h1>
+<h1>Welcome to the SlickGrid!</h1>
 
 <h2>What it is</h2>
 
 Quite simply, SlickGrid is a JavaScript grid/spreadsheet component.
 It is an advanced component and is going to be a bit more difficult to learn and configure, but once you realize its full potential, it will blow your mind!
 
-Some highlights:
+New highlights:
+    * Column Freezing(Supports left column freezing)
+    * Header Grouping
+    * Footer Row
+    * Support for group aggregates on group header.
+
+Existing highlights:
    
     * Adaptive virtual scrolling (handle hundreds of thousands of rows with extreme responsiveness)
     * Extremely fast rendering speed
