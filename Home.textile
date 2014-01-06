@@ -1,10 +1,4 @@
-<h1>Welcome to the SlickGrid!</h1>
-
-Do you use SlickGrid? Add your site to the [[Used By]]!
-
-"!http://api.coderwall.com/mleibman/endorsecount.png!":http://coderwall.com/mleibman
-
-Want to show your appreciation?  Hit "Donate!":https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=michael%2eleibman%40gmail%2ecom&lc=US&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted :)
+<h1>Welcome to the Advanced SlickGrid!</h1>
 
 <h2>What it is</h2>
 
@@ -12,7 +6,7 @@ Quite simply, SlickGrid is a JavaScript grid/spreadsheet component.
 It is an advanced component and is going to be a bit more difficult to learn and configure, but once you realize its full potential, it will blow your mind!
 
 Some highlights:
-
+   
     * Adaptive virtual scrolling (handle hundreds of thousands of rows with extreme responsiveness)
     * Extremely fast rendering speed
     * Supports jQuery UI Themes
