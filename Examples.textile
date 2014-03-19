@@ -89,3 +89,8 @@ _gaq.push(['_trackPageview']);
 
 * "Plugin: Column summary footers":http://vps.mattgraham.me/slickgrid/examples/example-plugin-summaryfooters.html
 
+* "Grouping Grid Header":http://hariharanpalani.github.com/SlickGrid/examples/example-HeaderGrouping.html
+               This example shows one level of grouping in grid header.
+	       
+	       
+	       
