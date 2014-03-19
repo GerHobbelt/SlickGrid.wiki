@@ -85,3 +85,5 @@ _gaq.push(['_trackPageview']);
 
 * "Frozen Spreadsheet":http://jlynch7.github.com/SlickGrid/examples/example-frozen-columns-and-rows-spreadsheet.html
 
+* "Plugin: Column summary footers":http://vps.mattgraham.me/slickgrid/examples/example-plugin-summaryfooters.html
+
