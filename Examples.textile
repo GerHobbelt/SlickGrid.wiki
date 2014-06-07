@@ -63,4 +63,4 @@ _gaq.push(['_trackPageview']);
 
 * "Plugin: Column header menu":http://vps.mattgraham.me/slickgrid/examples/example-plugin-headermenu.html
 
-* "Plugin: Column summary footers":http://vps.mattgraham.me/slickgrid/examples/example-plugin-summaryfooters.html
+* "Plugin: Column summary footers":http://vps.mattgraham.me/slickgrid/examples/example-plugin-summaryfooters-grouping.html
