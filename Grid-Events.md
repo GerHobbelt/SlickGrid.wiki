@@ -2,8 +2,16 @@ SlickGrid exposes the following events:
 
 * onScroll
 * onSort
+* onHeaderMouseEnter
+* onHeaderMouseLeave
 * onHeaderContextMenu
 * onHeaderClick
+* onHeaderCellRendered
+* onBeforeHeaderCellDestroy
+* onHeaderRowCellRendered
+* onBeforeHeaderRowCellDestroy
+* onFocusOut
+* onFocusSet
 * onMouseEnter
 * onMouseLeave
 * onClick
@@ -12,23 +20,31 @@ SlickGrid exposes the following events:
 * onKeyDown
 * onAddNewRow
 * onValidationError
+* onCanvasWidthChanged
 * onViewportChanged
+* onColumnsStartReorder
+* onColumnsReordering
 * onColumnsReordered
+* onColumnsStartResize
+* onColumnsResizing
 * onColumnsResized
 * onCellChange
 * onBeforeEditCell
 * onBeforeCellEditorDestroy
-* onHeaderCellRendered
-* onBeforeHeaderCellDestroy
 * onBeforeDestroy
 * onActiveCellChanged
 * onActiveCellPositionChanged
+* onHeaderDragInit
+* onHeaderDragStart
+* onHeaderDrag
+* onHeaderDragEnd
 * onDragInit
 * onDragStart
 * onDrag
 * onDragEnd
 * onSelectedRowsChanged
 * onCellCssStylesChanged
+* onRowsRendered
 
 You can subscribe to the above events using a syntax similar to:
 
