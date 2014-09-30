@@ -18,7 +18,7 @@ Learning
 * [[Writing Custom Cell Editors]]
 
 Tests
-* [Unit Tests](http://mleibman.github.com/SlickGrid/tests/index.html)
+* [Unit Tests](../tests/index.html)
 
 Contact/Support
 * [Ask for Help](https://groups.google.com/forum/#!forum/slickgrid)
