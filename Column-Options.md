@@ -2,7 +2,7 @@ Options which you can apply to the columns objects.
 
 | Option | Default | Description |
 |--------+---------+-------------+
-|asyncPostRender| null | This accepts a function of the form /function(cellNode, row, dataContext, colDef)/ and is used to post-process the cell's DOM node / nodes
+| asyncPostRender | null | This accepts a function of the form /function(cellNode, row, dataContext, colDef)/ and is used to post-process the cell's DOM node / nodes
 | behavior | null | Used by the the slick.rowMoveManager.js plugin for moving rows. Has no effect without the plugin installed.
 | cannotTriggerInsert | null | In the "Add New" row, determines whether clicking cells in this column can trigger row addition. If true, clicking on the cell in this column in the "Add New" row will not trigger row addition.
 | cssClass | "" | Accepts a string as a class name, applies that class to every row cell in the column. |
