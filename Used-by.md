@@ -18,7 +18,7 @@
 <li><a href="http://www.opzi.com" target="_blank">Opzi</a></li>
 <li><a href="http://www.springbase.com" target="_blank">Springbase</a></li>
 <li><a href="http://www.bluesoft.com.br" target="_blank">Bluesoft</a></li>
-<li><a href="http://spraakbanken.gu.se/korp/" target="_blank">The Swedish Language Bank at the University of Gothenburg</a>
+<li><a href="http://spraakbanken.gu.se/korp/" target="_blank">The Swedish Language Bank at the University of Gothenburg</a></li>
 <li><a href="http://www.om-manager.com" target="_blank">OM Labs - Used in the backend for the ticket system</a></li>
 <li><a href="http://www.surgeforward.com/" target="_blank">Surge Consulting Group</a></li>
 <li><a href="http://www.timeglider.com/" target="_blank">Timeglider</a></li>
@@ -63,4 +63,5 @@ loaded by JSON.</li>
 <li><a href="http://competera.net">Competera</a> - Used to show internal BI reports</li>
 <li><a href="https://sole.hsc.wvu.edu/">SOLE - Secure Online Learning Environment</a> - Used to display student grades in the gradebook module (Demo video <a href="http://screencast.com/t/deFmbkLVgf">here</a>)</li>
 <li><a href="http://www.unitysis.com/">Unitysis</a> - Used in our accounting system</li>
+<li><a href="http://ist.mit.edu/warehouse" target="_blank">The Data Warehouse Business Intelligence Team at MIT</a></li>
 </ul>
