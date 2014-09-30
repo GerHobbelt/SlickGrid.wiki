@@ -18,7 +18,7 @@ Learning
 * [[Writing Custom Cell Editors]]
 
 Tests
-* [Unit Tests](../tests/index.html)
+* [Unit Tests](../tree/k0stya-rowspan/tests/index.html)
 
 Contact/Support
 * [Ask for Help](https://groups.google.com/forum/#!forum/slickgrid)

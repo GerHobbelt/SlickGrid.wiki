@@ -23,14 +23,14 @@ As included in the examples or described in stable releases.
 | enableColumnReorder | true||
 | enableRowReordering | null| **WARNING**: Not contained in SlickGrid 2.1, may be deprecated |
 | enableTextSelectionOnCells | false||
-| explicitInitialization | false | See: [Example: Explicit Initialization](../examples/example-explicit-initialization.html) |
+| explicitInitialization | false | See: [Example: Explicit Initialization](../tree/k0stya-rowspan/examples/example-explicit-initialization.html) |
 | forceFitColumns | false | Force column sizes to fit into the container (preventing horizontal scrolling). Effectively sets column width to be 1/Number of Columns which on small containers may not be desirable |
 | forceSyncScrolling | false ||
 | formatterFactory | null | A factory object responsible to creating a formatter for a given cell. Must implement getFormatter(column). |
 | fullWidthRows | false | Will expand the table row divs to the full width of the container, table cell divs will remain aligned to the left |
 | headerRowHeight | 25 ||
 | leaveSpaceForNewRows | false ||
-| multiColumnSort | false | See: [Example: Multi-Column Sort](../examples/example-multi-column-sort.html) |
+| multiColumnSort | false | See: [Example: Multi-Column Sort](../tree/k0stya-rowspan/examples/example-multi-column-sort.html) |
 | multiSelect | true ||
 | rowHeight|25||
 | selectedCellCssClass | "selected" ||
