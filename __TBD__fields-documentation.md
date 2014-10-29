@@ -122,7 +122,6 @@ options.selectedCellCssClass
 options.showFooterRow
 options.showHeaderRow
 options.showTopPanel
-options.syncColumnCellResize
 options.topPanelHeight
 rowMetadata.columns
 rowMetadata.dataItemColumnValueExtractor
