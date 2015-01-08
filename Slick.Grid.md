@@ -398,9 +398,9 @@ Returns an object representing information about a cell's position. All coordina
 }
 ```
 
-<a name="gotoCell" href="Slick.Grid#wiki-gotoCell">#</a> grid.<b>gotoCell</b>(<i>row, cell, forceEdit</i>)
+<a name="gotoCell" href="Slick.Grid#wiki-gotoCell">#</a> grid.<b>gotoCell</b>(<i>row, cell, forceEditMode</i>)
 
-Accepts a `row` integer and a `cell` integer, scrolling the view to the row where `row` is its row index, and `cell` is its cell index. Optionally accepts a `forceEdit` boolean which, if true, will attempt to initiate the edit dialogue for the field in the specified cell.
+Accepts a `row` integer and a `cell` integer, scrolling the view to the row where `row` is its row index, and `cell` is its cell index. Optionally accepts a `forceEditMode` boolean which, if true, will attempt to initiate the edit dialogue for the field in the specified cell.
 
 Unlike `setActiveCell`, this scrolls the row into the viewport and sets the keyboard focus.
 
