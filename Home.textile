@@ -21,7 +21,6 @@ Some highlights:
     * Supports jQuery UI Themes
     * Background post-rendering for richer cells
     * Configurable & customizable
-    * Full keyboard navigation
     * Column resize/reorder/show/hide
     * Column autosizing & force-fit
     * Pluggable cell formatters & editors
