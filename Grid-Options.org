@@ -1,4 +1,4 @@
-As included in the examples or described in stable releases.
+As included in the examples or described in stable releases:
 
 | Option | Default | Description |
 |--------+---------+-------------|
