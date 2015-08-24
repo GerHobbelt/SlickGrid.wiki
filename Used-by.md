@@ -2,7 +2,7 @@
 
 <ul>
 <li><a href="http://instructure.com" target="_blank">Instructure</a> (<a href="http://www.canvaslms.com/">Canvas LMS</a>) - Used for gradebook functionality</li>
-<li><a href="https://stat.tetragy.com/operation/barplot" target="_blank">Quadstat Barplot Operation</a> - Used to display data sets for various browser-based Statistical operations</li>
+<li><a href="https://stat.tetragy.com/operation/barplot" target="_blank">Quadstat</a> - Used to display datasets for various browser-based statistical operations</li>
 <li><a href="https://mapline.com" target="_blank">Mapline</a></li>
 <li><a href="https://vidadigital.com.mx/es/servicio/fábrica-de-software/cotizar-desarrollo-de-aplicación-web/" target="_blank">Cotizar desarrollo de aplicación web</a> por <a href="https://vidadigital.com.mx/" target="_blank">Vida Digital</a></li>
 <li><a href="http://www.daptiv.com" target="_blank">Daptiv Inc.</a></li>
