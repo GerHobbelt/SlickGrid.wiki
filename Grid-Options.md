@@ -8,7 +8,7 @@ As included in the examples or described in stable releases:
 | autoEdit | true | Cell will not automatically go into edit mode when selected.|
 | autoHeight | false | This disables vertical scrolling. |
 | cellFlashingCssClass|"flashing"|A CSS class to apply to flashing cells via flashCell().|
-| cellHighlightCssClass|"selected"|A CSS class to apply to cells highlighted via setHighlightedCells().|
+| selectedCellCssClass|"selected"|A CSS class to apply to cells highlighted via XXXXXXXXXXXXXXXXXXXXXXXX().|
 | dataItemColumnValueExtractor | null ||
 | defaultColumnWidth|80||
 | defaultFormatter | defaultFormatter ||

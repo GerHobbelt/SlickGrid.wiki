@@ -140,6 +140,7 @@ Sets a new source for databinding and removes all rendered rows.  Note that this
 <a name="getDataLength" href="Slick.Grid#wiki-getDataLength">#</a> grid.<b>getDataLength</b>(<i></i>)
 
 Returns the size of the databinding source.
+
 ```javascript
 // Create an array of just the ids from every data item
 var ids = [];
@@ -147,13 +148,16 @@ for (var i=0; i<grid.getDataLength() ; i++) {
   ids.push(grid.getDataItem(i).id);
 }
 ```
+
 <a name="getOptions" href="Slick.Grid#wiki-getOptions">#</a> grid.<b>getOptions</b>(<i></i>)
 
 Returns an object containing all of the Grid options set on the grid. [See a list of Grid Options here](https://github.com/mleibman/SlickGrid/wiki/Grid-Options).
+
 ```javascript
 // Find all elements that are currently selected
 var $selectedCells = $('.' + grid.getOptions().selectedCellCssClass);
 ```
+
 <a name="getSelectedRows" href="Slick.Grid#wiki-getSelectedRows">#</a> grid.<b>getSelectedRows</b>(<i></i>)
 
 Returns an array of row indices corresponding to the currently selected rows.
@@ -167,6 +171,7 @@ Returns the current SelectionModel. [See here for more information about Selecti
 > `options` - An object with configuration options.
 
 Extends grid options with a given hash. If there is an active edit, the grid will attempt to commit the changes and only continue if the attempt succeeds.
+
 ```javascript
 // set a new CSS class for selected cells
 grid.setOptions( { selectedCellCssClass: "newSelection" } );
@@ -177,15 +182,18 @@ grid.setSelectedRows([0]);
 // get the elements for the selected cells
 $('.newSelection');
 ```
+
 <a name="setSelectedRows" href="Slick.Grid#wiki-setSelectedRows">#</a> grid.<b>setSelectedRows</b>(<i>rowsArray</i>)
 
 > `rowsArray` - An array of row numbers.
 
 Accepts an array of row indices and applies the current `selectedCellCssClass` to the cells in the row, respecting whether cells have been flagged as `selectable`.
+
 ```javascript
 // Select the first three rows
 grid.setSelectedRows([0, 1, 2]);
 ```
+
 <a name="setSelectionModel" href="Slick.Grid#wiki-setSelectionModel">#</a> grid.<b>setSelectionModel</b>(<i>selectionModel</i>)
 
 `selectionModel` - A [SelectionModel](https://github.com/mleibman/SlickGrid/wiki/Handling-selection).
@@ -210,17 +218,20 @@ var column = grid.getColumns()[grid.getColumnIndex("title")]
 <a name="getColumns" href="Slick.Grid#wiki-getColumns">#</a> grid.<b>getColumns</b>(<i></i>)
 
 Returns an array of column definitions, containing the option settings for each individual column.
+
 ```javascript
 // Log to console whether the first column is sortable
 var cols = grid.getColumns();
 var sortable = cols[0].sortable;
 sortable ? console.log("It's sortable!") : console.log("It's not sortable!");
 ```
+
 <a name="setColumns" href="Slick.Grid#wiki-setColumns">#</a> grid.<b>setColumns</b>(<i>columnDefinitions</i>)
 
 >`columnDefinitions` - An array of column definitions.
 
 Sets grid columns.  Column headers will be recreated and all rendered rows will be removed.  To re-render the grid (if necessary), call `render()`.
+
 ```javascript
 // Change the name of the first column to "First"
 var data = grid.getColumns();
@@ -245,10 +256,12 @@ Accepts an array of objects in the form `[ { columnId: [string], sortAsc: [boole
 > `toolTip` - New column tooltip.
 
 Updates an existing column definition and a corresponding header DOM element with the new title and tooltip.
+
 ```javascript
 // Change the column with an id of 'FirstName' to have the name "A First Name", and no tooltip.
 grid.updateColumnHeader("FirstName", "A First Name");
 ```
+
 # <a name="header-cells" href="Slick.Grid#wiki-header-cells">#</a> Cells
 
 <a name="addCellCssStyles" href="Slick.Grid#wiki-addCellCssStyles">#</a> grid.<b>addCellCssStyles</b>(<i>key, hash</i>)
@@ -294,6 +307,7 @@ Returns `true` if selecting the row causes this particular cell to have the `sel
 >`editor` - A SlickGrid editor (see examples in `slick.editors.js`).
 
 Attempts to switch the active cell into edit mode. Will throw an error if the cell is set to be not editable. Uses the specified `editor`, otherwise defaults to any default editor for that given cell.
+
 ```javascript
 // Assuming slick.editors.js is included...
 // Set the first cell in the first row to be active
@@ -302,6 +316,7 @@ grid.setActiveCell(0,0);
 // Invoke the Date editor on that cell
 grid.editActiveCell(Slick.Editors.Date);
 ```
+
 <a name="flashCell" href="Slick.Grid#wiki-flashCell">#</a> grid.<b>flashCell</b>(<i>row, cell, speed</i>)
 
 >`row` - A row index.
@@ -315,15 +330,18 @@ Flashes the cell twice by toggling the CSS class 4 times.
 <a name="getActiveCell" href="Slick.Grid#wiki-getActiveCell">#</a> grid.<b>getActiveCell</b>(<i></i>)
 
 Returns an object representing the coordinates of the currently active cell:
+
 ```javascript
 {
   row: activeRow, 
   cell: activeCell
 }
 ```
+
 <a name="getActiveCellNode" href="Slick.Grid#wiki-getActiveCellNode">#</a> grid.<b>getActiveCellNode</b>(<i></i>)
 
 Returns the DOM element containing the currently active cell. If no cell is active, null is returned.
+
 ```javascript
 // Get the element for the active cell
 var $active = $(grid.getActiveCellNode())
@@ -331,6 +349,7 @@ var $active = $(grid.getActiveCellNode())
 // Add a new class to the active cell
 $active.addClass('myClass');
 ```
+
 <a name="getActiveCellPosition" href="Slick.Grid#wiki-getActiveCellPosition">#</a> grid.<b>getActiveCellPosition</b>(<i></i>)
 
 Returns an object representing information about the active cell's position. All coordinates are absolute and take into consideration the visibility and scrolling position of all ancestors. The object takes the form:
@@ -470,7 +489,9 @@ Sets CSS classes to specific grid cells by calling `removeCellCssStyles(key)` fo
 
 Suppose you have a grid with columns:
 
+```javascript
 ["login", "name", "birthday", "age", "likes_icecream", "favorite_cake"]
+```
 
 ...and you'd like to highlight the "birthday" and "age" columns for people whose birthday is today, in this case, rows at index 0 and 9. (The first and tenth row in the grid).
 
@@ -496,10 +517,12 @@ grid.setCellCssStyles("birthday_highlight", {
 <a name="getCanvasNode" href="Slick.Grid#wiki-getCanvasNode">#</a> grid.<b>getCanvasNode</b>(<i></i>)
 
 Returns the DIV element matching class `grid-canvas`, which contains every data row currently being rendered in the DOM.
+
 ```javascript
 // Get the total number of data rows being rendered in the DOM.
 var numRenderedRows = $(grid.getCanvasNode()).children().length;
 ```
+
 <a name="getGridPosition" href="Slick.Grid#wiki-getGridPosition">#</a> grid.<b>getGridPosition</b>(<i></i>)
 
 Returns an object representing information about the grid's position on the page. The object takes the form:
@@ -539,6 +562,7 @@ Also accepts `viewportTop` and `viewportLeft` offsets to tell you what would be 
 <a name="invalidate" href="Slick.Grid#wiki-invalidate">#</a> grid.<b>invalidate</b>(<i></i>)
 
 Redraws the grid. Invalidates all rows and calls `render()`.
+
 ```javascript
 // Change the name property of the first row
 var data = grid.getData();
@@ -547,6 +571,7 @@ data[0].name = "New name!"
 // Call invalidate to render the data again. No need to call render, as this calls it for you.
 grid.invalidate();
 ```
+
 <a name="invalidateAllRows" href="Slick.Grid#wiki-invalidateAllRows">#</a> grid.<b>invalidateAllRows</b>(<i></i>)
 
 Tells the grid that all rows in the table are invalid. (If `render()` is called after this, it will redraw the entire grid.)
@@ -562,6 +587,7 @@ Tells the grid that the row specified by `row` is invalid. (If `render()` is cal
 > `rows` - An array of row indices.
 
 Accepts an array of row indices, and tells the grid that those rows are invalid. (If `render()` is called after this, it will redraw the contents of those rows.)
+
 ```javascript
 // Change the name property of the first row
 var data = grid.getData();
@@ -574,6 +600,7 @@ grid.invalidateRows([0,1]);
 // Call render to render them again
 grid.render();
 ```
+
 <a name="render" href="Slick.Grid#wiki-render">#</a> grid.<b>render</b>(<i></i>)
 
 Rerenders rows in the DOM.
@@ -642,15 +669,18 @@ If a header row is implemented and has one child for each column, as seen in the
 <a name="getSortColumns" href="Slick.Grid#wiki-getSortColumns">#</a> grid.<b>getSortColumns</b>(<i></i>)
 
 Returns an array of objects representing columns that have a sort glyph in the header: 
+
 ```javascript
 { 
   columnId: [string],
   sortAsc:  [boolean]
 }
 ```
+
 <a name="getTopPanel" href="Slick.Grid#wiki-getTopPanel">#</a> grid.<b>getTopPanel</b>(<i></i>)
 
 Returns the DIV element of the top panel. The panel is hidden by default, but you can show it by initializing the grid with `showTopPanel` set to `true`, or by calling `grid.setTopPanelVisibility(true)`.
+
 ```javascript
 // Create a subheader and attach it to the top panel
 $("<div>Here is a subheader!</div>")
