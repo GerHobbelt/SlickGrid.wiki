@@ -14,13 +14,19 @@ Want to show your appreciation?  Hit "Donate!":https://www.paypal.com/cgi-bin/we
 Quite simply, SlickGrid is a JavaScript grid/spreadsheet component.
 It is an advanced component and is going to be a bit more difficult to learn and configure, but once you realize its full potential, it will blow your mind!
 
-Some highlights:
+Working On:
+    * Column Freezing/Pinning (Not just left column freezing!)
+    * Header & Footer Row integration into the canvas for faster DOM rendering
+    * Faster visual response / faster DOM rendering / user event handling
 
+Existing highlights:
+   
     * Adaptive virtual scrolling (handle hundreds of thousands of rows with extreme responsiveness)
     * Extremely fast rendering speed
     * Supports jQuery UI Themes
     * Background post-rendering for richer cells
     * Configurable & customizable
+    * Full keyboard navigation
     * Column resize/reorder/show/hide
     * Column autosizing & force-fit
     * Pluggable cell formatters & editors
