@@ -177,6 +177,7 @@ Extends grid options with a given hash. If there is an active edit, the grid wil
 grid.setOptions( { selectedCellCssClass: "newSelection" } );
 
 // Select the first row
+// @TODO: inspect & remove        
 grid.setSelectedRows([0]);
 
 // get the elements for the selected cells
@@ -185,12 +186,15 @@ $('.newSelection');
 
 <a name="setSelectedRows" href="Slick.Grid#wiki-setSelectedRows">#</a> grid.<b>setSelectedRows</b>(<i>rowsArray</i>)
 
+** WARNING **: obsoleted / deprecated; needs rework!
+
 > `rowsArray` - An array of row numbers.
 
 Accepts an array of row indices and applies the current `selectedCellCssClass` to the cells in the row, respecting whether cells have been flagged as `selectable`.
 
 ```javascript
 // Select the first three rows
+// @TODO: inspect & remove        
 grid.setSelectedRows([0, 1, 2]);
 ```
 
