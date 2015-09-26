@@ -8,6 +8,7 @@ http://labs.nereo.com/slick.html
 ## AutoFilter and Fill Down Plugins
 
 ### Filter
+
 Adds a filter option to a column header allowing multiple values to be selected/un-selected as well as a Sort Ascending/Sort Descending option.
 
 ### Fill Down

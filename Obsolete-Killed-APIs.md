@@ -22,3 +22,9 @@ Now we have selection models which drive this stuff. Though the SlickGrid-intern
 
 See the notes above for `setHighlightedCells()`: these need to be made to work for the CellSelectionModel or otherwise...
 
+## `onSelectedRowsChanged` event
+
+Ditto. We're always interested in ranges; rows are derived off those.
+
+
+

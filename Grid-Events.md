@@ -42,13 +42,23 @@ SlickGrid exposes the following events:
 * onDragStart
 * onDrag
 * onDragEnd
-* onSelectedRowsChanged
+* onSelectedRowsChanged -- **obsoleted**
+* onSelectedRangesChanged 
+
+  ```  
+  {
+    rows: selectedRows,
+    ranges: ranges,
+    hash: hash,             // `ranges` filtered through `canCellBeSelected()`, ready for `setCellCssStyles()` et al 
+    grid: self
+  }
+  ```
 * onCellCssStylesChanged
 * onRowsRendered
 
 You can subscribe to the above events using a syntax similar to:
 
-    gridInstance.onXYZEvent.subscribe(function(e,args){
+    gridInstance.onXYZEvent.subscribe(function (e,args) {
         //event handling code.
     });
 
