@@ -122,7 +122,7 @@ function syncGridSelection(grid, preserveHidden) {
     }
   }
 
-  grid.onSelectedRowsChanged.subscribe(function(e, args) {
+  grid.onSelectedRangesChanged.subscribe(function(e, args) {
     if (inHandler) { return; }
     selectedRowIds = self.mapRowsToIds(grid.getSelectedRows());
   });
