@@ -1,7 +1,7 @@
 (Edit the page to let me know how you are using SlickGrid)
 
 <ul>
-<li><a href="http://researchanalysis.com" target="_blank">researchanalysis.com</a> - Presenting a list of scientific claims in the area of biomedical research</li>
+<li><a href="http://researchanalysis.com" target="_blank">researchanalysis.com</a> - Presenting scientific claims in the area of biomedical research</li>
 <li><a href="http://instructure.com" target="_blank">Instructure</a> (<a href="http://www.canvaslms.com/">Canvas LMS</a>) - Used for gradebook functionality</li>
 <li><a href="https://stat.tetragy.com/operation/barplot" target="_blank">Quadstat</a> - Used to display datasets for various browser-based statistical operations</li>
 <li><a href="https://mapline.com" target="_blank">Mapline</a></li>
