@@ -71,6 +71,8 @@ _gaq.push(['_trackPageview']);
 
 * "Using dataItemColumnValueExtractor option to specify a custom column value extractor":http://mleibman.github.com/SlickGrid/examples/example-custom-column-value-extractor.html
 
+* "RTL Support":http://geriamir.github.com/SlickGrid/examples/example-rtl.html
+
 * "Plugin: Column header buttons":http://mleibman.github.com/SlickGrid/examples/example-plugin-headerbuttons.html
 
 * "Plugin: Column header menu":http://mleibman.github.com/SlickGrid/examples/example-plugin-headermenu.html

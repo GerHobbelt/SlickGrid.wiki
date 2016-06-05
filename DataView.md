@@ -99,6 +99,8 @@ DataView exposes several methods in order to map ids to items to rows in the gri
 
 ## Synchronizing selection & cell CSS styles
 
+** WARNING **: obsoleted / deprecated; needs rework!
+
 One of the most common questions about DataView is how to synchronize the selection or cell CSS styles state on DataView changes.  Let's say that the user selected a row.  If they then change the filter on the DataView to hide some items, the grid gets a call to invalidate all changed rows, including the selected one, but it doesn't know that the item that was displayed there has moved somewhere else.  What we need to do, is to store the ids of items that were selected, and to update the selection on the grid any time the DataView is modified.
 
 Luckily, there is a helper method on the DataView that can take care of that:
@@ -120,6 +122,7 @@ function syncGridSelection(grid, preserveHidden) {
       if (!preserveHidden) {
         selectedRowIds = self.mapRowsToIds(selectedRows);
       }
+      // @TODO: inspect & remove        
       grid.setSelectedRows(selectedRows);
       inHandler = false;
     }
@@ -270,3 +273,4 @@ dataView.endUpdate();
 ## Advanced topics
 
 ## API reference
+

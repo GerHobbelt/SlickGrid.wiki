@@ -30,3 +30,7 @@ This is the API reference for SlickGrid.
 ### [[Slick.CellRangeDecorator]]
 
 ### [[Slick.CellRangeSelector]]
+
+### [[Obsoleted / Killed Stuff]]
+
+[[Obsolete-Killed-APIs]]
